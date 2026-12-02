@@ -1,0 +1,31 @@
+.christmas-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px;
+  background-color: #155c36;
+  color: white;
+  position: relative;
+  z-index: 10000;
+  overflow: hidden;
+}
+
+.christmas-track {
+  display: flex;
+  white-space: nowrap;
+  animation: christmas-scroll 22s linear infinite;
+}
+
+.christmas-track span {
+  flex-shrink: 0;
+  padding-right: 45px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+@keyframes christmas-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
