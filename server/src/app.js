@@ -4,7 +4,10 @@ const path = require("path");
 const fs = require("fs");
 
 const app = express();
-
+app.use((req, res, next) => {
+  console.log("[request]", req.method, req.originalUrl);
+  next();
+});
 // Hostinger (and most hosts) put the app behind a proxy — needed so
 // express-rate-limit sees the real visitor IP instead of the proxy's.
 app.set("trust proxy", 1);
