@@ -1,4 +1,4 @@
-import "./Snowfall.css";
+import "./snowfall.css";
 
 const snowflakes = Array.from({ length: 35 }, (_, i) => ({
   id: i,
