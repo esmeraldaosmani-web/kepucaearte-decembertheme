@@ -130,7 +130,7 @@ export default function Home() {
             {t("home.heroStamp")}
           </Stamp>
           <h1
-            className="font-display text-4xl sm:text-5xl md:text-7xl leading-[0.95] tracking-tight text-ink"
+            className="font-display text-4xl sm:text-5xl md:text-7xl leading-[0.95] tracking-tight text-paper"
             style={{
               WebkitTextStroke: "0.4px white",
               paintOrder: "stroke fill",
